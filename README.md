@@ -1,5 +1,8 @@
 # GraphOne / FrontierAtlas Intelligence Pipeline
 
+**[Portfolio project overview](https://raj-aryan-portfolio-nine.vercel.app/#other-work)** · Local development and pipeline reproduction instructions below; no public hosted dashboard is verified.
+
+
 [![CI](https://github.com/rajaryan1111/graphone-intelligence-pipeline/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rajaryan1111/graphone-intelligence-pipeline/actions/workflows/ci.yml)
 
 Async, fault-tolerant ingestion pipeline for AI research papers, startups,
